@@ -1,7 +1,7 @@
 const productionFormRecipients: string[] = ['attorney@kingburkelaw.com']
 const developmentFormRecipients: string[] = ['julio@akomplice.ai']
 
-const productionFormBcc: string[] = ['alea@fusion360agency.com', 'julio@akomplice.ai']
+const productionFormBcc: string[] = ['alea@fusion360agency.com']
 const developmentFormBcc: string[] = []
 
 const isProduction = process.env.NODE_ENV === 'production'
